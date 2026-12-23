@@ -162,3 +162,7 @@ Edit them as needed after copying.
 ## Getting Started
 
 Refer to the `README.md` in each subdirectory for component-specific instructions.
+
+## Funding
+
+Orchestra is part of the [Bioconductor](https://bioconductor.org) project and is supported by the National Cancer Institute of the National Institutes of Health under award [U24CA289073](https://reporter.nih.gov/project-details/11395169). The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health.
