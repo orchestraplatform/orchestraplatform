@@ -35,3 +35,7 @@ Sessions run in isolated namespaces, each reachable at its own subdomain. See th
 - [Contribute a workshop](/docs/contribute/overview/) — add a workshop to a catalog (hosted or your own).
 
 Orchestra is open source; report issues, request features, or contribute on GitHub.
+
+## Funding
+
+Orchestra is part of the [Bioconductor](https://bioconductor.org) project and is supported by the National Cancer Institute of the National Institutes of Health under award [U24CA289073](https://reporter.nih.gov/project-details/11395169). The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health.
